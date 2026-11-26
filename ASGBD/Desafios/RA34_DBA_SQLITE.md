@@ -48,6 +48,9 @@ Crea las siguientes tablas básicas con las restricciones adecuadas:
 
 Justifica cuánto ocupa la base de datos en disco. ¿En qué momento aumenta de tamaño si se mete más info? ¿Cómo harías algo para optimizar eso?
 
+Al crear la base de datos frutitas.db con las tres tablas Mandarinas, Melocotones y Caquis, el archivo ocupa 20 KB en disco antes de insertar ningún dato.
+<img width="485" height="36" alt="image" src="https://github.com/user-attachments/assets/ca981eb2-798b-4720-a735-534a56b9204f" />
+
 ### 2. Optimización del rendimiento y mantenimiento (5 puntos)
 
 Se ha encontrado un trozo de log de consultas a la base de datos durante el día 27 de octubre de 2024 (enlace arriba). Se pide qué optimizaciones realizarías y por qué, para mejorar la base de datos en función de la información que te ofrece el log, y justifícalo.
